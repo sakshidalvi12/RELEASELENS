@@ -1,5 +1,7 @@
 # ReleaseLens
 
+![ReleaseLens Demo](./demo.gif)
+
 Deployment readiness and configuration drift detection for teams that maintain Development, Staging and Production environments.
 
 ## The problem
