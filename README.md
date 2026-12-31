@@ -25,11 +25,10 @@
 5. [Architecture](#architecture)
 6. [Setup & Installation](#setup--installation)
 7. [Running the Application](#running-the-application)
-8. [Application Screenshots](#application-screenshots)
-9. [AI Development with Code0](#ai-development-with-code0)
-10. [API Documentation](#api-documentation)
-11. [Testing](#testing)
-12. [Known Limitations](#known-limitations)
+8. [AI Development with Code0](#ai-development-with-code0)
+9. [API Documentation](#api-documentation)
+10. [Testing](#testing)
+11. [Known Limitations](#known-limitations)
 
 ---
 
@@ -346,143 +345,6 @@ npm run dev
 | `npm run db:seed` | Creates demo data. No duplicates on re-run. |
 | `npm run db:reset` | Deletes all collections. Requires `--confirm <database-name>`. |
 | `npm test` | Runs the test suite. |
-
----
-
-## Application Screenshots
-
-### Authentication & Dashboard
-
-**Login Page**
-- Clean authentication interface with form validation
-- JWT-based security with httpOnly cookies
-- Registration and password recovery links
-
-![Login](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Login+Page)
-
-**Dashboard Overview**
-- Real-time project summary cards
-- Recent activity feed
-- Critical drift alerts
-- Pending deployments list
-
-![Dashboard](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Dashboard+Overview)
-
-### Project Management
-
-**Projects List**
-- All projects with environment counts
-- Last updated timestamps
-- Quick actions (view, edit, delete)
-- Create new project button
-
-![Projects](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Projects+List)
-
-**Environment Management**
-- Dev, Staging, Production environments
-- Environment status badges
-- Snapshot counts
-- Add new environment
-
-![Environments](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Environments)
-
-### Configuration Snapshots
-
-**JSON Editor Mode**
-- Full JSON editor with syntax highlighting
-- Bulk configuration import
-- Validation messages
-- Version auto-increment
-
-![JSON Editor](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Snapshot+Editor+JSON)
-
-**Key-Value Editor Mode**
-- Precision editing with key-value pairs
-- Type selector (String, Number, Boolean, Null)
-- Sensitive key detection
-- Real-time validation
-
-![KV Editor](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Snapshot+Editor+KV)
-
-**Configuration History**
-- Timeline view of all snapshots
-- Version numbers with timestamps
-- Compare and rollback options
-- Created by user information
-
-![History](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Configuration+History)
-
-### Drift Detection
-
-**Comparison Selection**
-- Source and target environment dropdowns
-- Snapshot version selectors
-- Preview before comparison
-
-![Compare Selection](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Compare+Selection)
-
-**Comparison Results**
-- Side-by-side diff viewer
-- Added keys (green highlight)
-- Removed keys (red highlight)
-- Modified keys (yellow highlight)
-- Unchanged keys (gray)
-
-![Comparison Results](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Comparison+Results)
-
-**Drift Report**
-- Severity summary (Critical, Warning, Info, Expected)
-- Risk score calculation
-- Detailed recommendations
-- Export to CSV
-
-![Drift Report](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Drift+Report)
-
-### Deployment Management
-
-**Create Deployment**
-- Source and target environment selection
-- Automatic drift comparison
-- Readiness score calculation
-- Deployment checklist
-
-![Create Deployment](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Create+Deployment)
-
-**Readiness Score Breakdown**
-- Overall score (0-100)
-- Transparent deduction breakdown:
-  - Critical findings cap at 49
-  - Checklist incomplete deductions
-  - Warning deductions
-- Status indicator (Not Ready, Needs Review, Ready)
-
-![Readiness Score](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Readiness+Score)
-
-**Deployment Approval**
-- Approval button (blocked if critical findings)
-- Override option with required reason
-- Stale snapshot warnings
-- Status transition tracking
-
-![Deployment Approval](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Deployment+Approval)
-
-### Time Machine
-
-**Rollback Preview**
-- Current configuration display
-- Target (rollback) configuration preview
-- Difference highlighting
-- Confirm before applying
-
-![Rollback Preview](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Rollback+Preview)
-
-**Activity Log**
-- Complete audit trail
-- User actions with timestamps
-- Entity type and ID tracking
-- Filterable by project/user/date
-
-![Activity Log](https://via.placeholder.com/800x450/1a1a1a/ffffff?text=Activity+Log)
 
 ---
 
